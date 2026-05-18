@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+Pods/
+__MACOSX/
+.idea/
+*.xcuserdatad/
+xcuserdata/
+build/
+DerivedData/
+*.zip
+GoogleService-Info.plist
+*.log
